@@ -1,0 +1,153 @@
+.offers {
+  width: min(1240px, 92%);
+  min-height: 430px;
+  margin: 64px auto;
+  padding: 20px;
+  border-radius: 36px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: stretch;
+  gap: 20px;
+  background: #faf5ef;
+  border: 1px solid rgba(122, 59, 8, 0.16);
+  box-shadow: 0 22px 50px rgba(28, 20, 15, 0.08);
+  overflow: hidden;
+}
+
+.offers-left {
+  padding: 44px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(201, 122, 50, 0.12), transparent 55%),
+    #fffdfb;
+  border: 1px solid rgba(122, 59, 8, 0.08);
+}
+
+.offers-left h1 {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.8rem, 4.6vw, 4.3rem);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: #1c140f;
+}
+
+.offers-left h1:nth-of-type(1) {
+  font-style: italic;
+  font-weight: 500;
+  color: #7a3b08;
+}
+
+.offers-left h1:nth-of-type(2) {
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #1c140f;
+}
+
+.offers-left p {
+  margin: 22px 0 30px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(122, 59, 8, 0.18);
+  max-width: 390px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #5b4638;
+}
+
+.offers-left button {
+  position: relative;
+  padding: 14px 34px;
+  border: 1px solid #1c140f;
+  border-radius: 999px;
+  background: #1c140f;
+  color: #faf5ef;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.offers-left button::after {
+  content: ' →';
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.offers-left button:hover {
+  background: #7a3b08;
+  border-color: #7a3b08;
+  box-shadow: 0 12px 24px rgba(122, 59, 8, 0.25);
+  transform: translateY(-2px);
+}
+
+.offers-left button:hover::after {
+  transform: translateX(4px);
+}
+
+.offers-right {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 50% 68%, rgba(122, 59, 8, 0.24), transparent 58%),
+    linear-gradient(165deg, #864b07 0%, #dfc6aa 100%);
+  border: 1px solid rgba(122, 59, 8, 0.14);
+  overflow: hidden;
+}
+
+/* Subtle floor shadow under the chair */
+.offers-right::after {
+  content: '';
+  position: absolute;
+  bottom: 26px;
+  width: 56%;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(28, 20, 15, 0.42) 0%, transparent 72%);
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+.offers-right img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 340px;
+  max-height: 350px;
+  object-fit: contain;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.offers:hover .offers-right img {
+  transform: translateY(-6px) scale(1.03);
+}
+
+@media (max-width: 920px) {
+  .offers {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    border-radius: 28px;
+  }
+
+  .offers-left {
+    padding: 32px 24px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .offers-right {
+    min-height: 290px;
+  }
+}

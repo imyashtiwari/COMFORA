@@ -1,0 +1,186 @@
+.loginsignup,
+.loginsignup * {
+  box-sizing: border-box;
+}
+
+.loginsignup {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px 72px;
+  background: #faf5ef;
+}
+
+.loginsignup-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 42px 38px 36px;
+  border-radius: 28px;
+  background: #fffdfb;
+  border: 1px solid rgba(122, 59, 8, 0.16);
+  box-shadow: 0 18px 40px rgba(28, 20, 15, 0.07);
+}
+
+.loginsignup-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.loginsignup-badge {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #7a3b08;
+  background: #f6ede3;
+  border: 1px solid rgba(122, 59, 8, 0.2);
+}
+
+.loginsignup-header h1 {
+  margin: 0 0 8px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #1c140f;
+}
+
+.loginsignup-header p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: #5b4638;
+}
+
+.loginsignup-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.loginsignup-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.loginsignup-input-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1c140f;
+  padding-left: 4px;
+}
+
+.loginsignup-input-group input {
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(122, 59, 8, 0.24);
+  background: #faf5ef;
+  color: #1c140f;
+  font-size: 0.96rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.loginsignup-input-group input::placeholder {
+  color: #9c8270;
+}
+
+.loginsignup-input-group input:focus {
+  background: #ffffff;
+  border-color: #7a3b08;
+  box-shadow: 0 0 0 3px rgba(122, 59, 8, 0.12);
+}
+
+.loginsignup-agree {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 2px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #5b4638;
+  cursor: pointer;
+}
+
+.loginsignup-agree input[type='checkbox'] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: #7a3b08;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.loginsignup-agree strong {
+  color: #1c140f;
+  font-weight: 600;
+}
+
+.loginsignup-btn {
+  margin-top: 8px;
+  width: 100%;
+  height: 52px;
+  border: 1px solid #1c140f;
+  border-radius: 999px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #faf5ef;
+  background: #1c140f;
+  cursor: pointer;
+  transition: background 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.loginsignup-btn:hover {
+  background: #7a3b08;
+  border-color: #7a3b08;
+  transform: translateY(-1px);
+}
+
+.loginsignup-btn:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.loginsignup-toggle {
+  margin: 22px 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+  color: #5b4638;
+}
+
+.loginsignup-toggle span {
+  color: #7a3b08;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.loginsignup-toggle span:hover {
+  color: #1c140f;
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .loginsignup {
+    padding: 36px 16px 52px;
+  }
+
+  .loginsignup-container {
+    padding: 32px 22px 28px;
+    border-radius: 22px;
+  }
+
+  .loginsignup-header h1 {
+    font-size: 2rem;
+  }
+}
